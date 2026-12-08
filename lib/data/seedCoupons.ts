@@ -1,0 +1,40 @@
+import { Coupon } from "@/lib/types";
+
+export const SEED_COUPONS: Coupon[] = [
+  {
+    id: "cpn-1",
+    code: "SALON10",
+    type: "percentage",
+    value: 10,
+    minOrder: 1500,
+    usageLimit: 200,
+    usedCount: 14,
+    expiryDate: "2027-03-31",
+    active: true,
+    bannerText: "10% off orders above ₹1,500 with code SALON10",
+  },
+  {
+    id: "cpn-2",
+    code: "BRIDAL300",
+    type: "flat",
+    value: 300,
+    minOrder: 2500,
+    usageLimit: 100,
+    usedCount: 5,
+    expiryDate: "2027-02-28",
+    active: true,
+    bannerText: "Flat ₹300 off bridal kits & equipment over ₹2,500",
+  },
+  {
+    id: "cpn-3",
+    code: "PRO15",
+    type: "percentage",
+    value: 15,
+    minOrder: 5000,
+    usageLimit: 50,
+    usedCount: 2,
+    expiryDate: "2027-06-30",
+    active: true,
+    bannerText: "15% off bulk studio restocks above ₹5,000",
+  },
+];
